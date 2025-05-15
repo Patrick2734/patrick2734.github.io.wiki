@@ -8,8 +8,8 @@ Key Features:
 
 * Structured Content: The repository contains various HTML files that cover different sections of the website:
 
-* * about_me.html and about_me_it.html: Personal background.
-* * projects.html and projects_it.html: Showcase of projects.
+ * about_me.html and about_me_it.html: Personal background.
+ * projects.html and projects_it.html: Showcase of projects.
 * * school.html and school_it.html: Educational background.
 * * ability.html and ability_it.html: Skills and competencies.
 * * personalInterests.html and personalInterests_it.html: Hobbies and interests.
